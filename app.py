@@ -318,8 +318,8 @@ def add_product():
         return
     st.subheader("إضافة قطعة غيار")
     with st.form("new_product"):
-    title=st.text_input("اسم القطعة *")
-    cols=st.columns(2)
+        title=st.text_input("اسم القطعة *")
+        cols=st.columns(2)
         category=cols[0].selectbox("الصنف",["محرك","هيكل","كهرباء","ميكانيك","إلكترونيات","عجلات وإطارات","أخرى"])
         condition=cols[1].selectbox("حالة القطعة",["مستعملة","جديدة"])
         cols=st.columns(2)
