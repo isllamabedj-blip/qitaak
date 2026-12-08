@@ -158,7 +158,7 @@ def sidebar():
 def auth_panel():
     st.subheader("الدخول إلى قطعك")
     tab1, tab2 = st.tabs(["تسجيل الدخول","إنشاء حساب"])
-      with tab1:
+     with tab1:
         with st.form("login"):
             email = st.text_input("البريد الإلكتروني")
             password = st.text_input("كلمة المرور", type="password")
